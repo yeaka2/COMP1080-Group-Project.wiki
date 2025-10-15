@@ -8,5 +8,5 @@ Welcome to the COMP1080-Group-Project wiki!
 * Charlotte
 
 ## Project Part
-[Proposal](url)
-[User Stories / Product Backlog](url)
+1. [Proposal](https://github.com/yeaka2/COMP1080-Group-Project/wiki/Proposal-of-Lost-and-Found-System)
+2. [User Stories / Product Backlog](url)
