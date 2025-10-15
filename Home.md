@@ -6,3 +6,7 @@ Welcome to the COMP1080-Group-Project wiki!
 * Jinze Zhu
 * Sagirilzy
 * Charlotte
+
+## Project Part
+[Proposal](url)
+[User Stories / Product Backlog](url)
